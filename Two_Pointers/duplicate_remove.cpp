@@ -1,26 +1,31 @@
 #include <iostream>
 using namespace std;
 
-int main(){
+int main() {
 
-    int arr[] = {1,1,1,2,2,3};
-    int low = 0;
-    int high = 1;
-    int count = 1;
+    int arr[] = {1, 1, 1, 2, 2, 3};
 
     int n = sizeof(arr) / sizeof(arr[0]);
 
-    while(high < n){
-        if(arr[high]==arr[high-1]){
-            high++;
-            continue;
+    int low = 0;
+    int high = 1;
+
+    while (high < n) {
+        if (arr[high] != arr[low]) {
+            low++;
+            arr[low] = arr[high];
         }
-        arr[low+1] = arr[high];
-        count++;
         high++;
     }
 
-    cout << "Total no of unique element : " << count;
+    int k = low +1 ;
+
+    cout << "Unique elements: ";
+    for (int i = 0; i < k; i++) {
+        cout << arr[i] << " ";
+    }
+
+    cout << "\nCount = " << k;
 
     return 0;
 }

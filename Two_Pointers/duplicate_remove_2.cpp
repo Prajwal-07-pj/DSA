@@ -20,14 +20,11 @@ int main(){
 
     int k = low+2;
 
-    int count = 0;
 
     for(int i =0;i<k;i++){
         cout << arr[i] << " ";
-        count ++;
     }
 
-    cout << "Count " << count;
 
 
     return 0;
