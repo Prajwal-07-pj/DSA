@@ -14,10 +14,10 @@ int main(){
         sum = sum + arr[i];
     }
 
-    int res = sum;
+    int result = sum;
 
     while(high<n){
-        res = max(res,sum);
+        result = max(result,sum);
         low++;
         high++;
 
@@ -31,7 +31,7 @@ int main(){
     
     }
 
-    cout << res;
+    cout << result;
 
     return 0;
 }
